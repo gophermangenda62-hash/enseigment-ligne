@@ -1,0 +1,3 @@
+- [x] Mettre des icônes (emoji) devant chaque élément des deux listes dans index_html_external_css.html
+- [x] Ajouter un petit style CSS pour aligner l’icône et le texte
+- [x] Vérifier en ouvrant la page dans le navigateur

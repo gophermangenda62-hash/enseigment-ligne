@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Enseignant</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #fafafa;
+            color: #1a1a1a;
+        }
+
+        .teacher-dashboard {
+            width: 90%;
+            max-width: 440px;
+            padding: 2.5rem;
+            background: #ffffff;
+            border: 1px solid #eaeaea;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+        }
+
+        /* En-tête Enseignant */
+        .header {
+            margin-bottom: 2rem;
+        }
+
+        .avatar-section {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1rem;
+        }
+
+        .avatar-placeholder {
+            width: 40px;
+            height: 40px;
+            background: #f0fdf4;
+            color: #16a34a;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #1a1a1a;
+        }
+
+        .date-sub {
+            color: #888;
+            font-size: 0.85rem;
+        }
+
+        /* Grille de stats simples */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: #f8fafc;
+            border: 1px solid #f1f5f9;
+            padding: 1rem;
+            border-radius: 12px;
+        }
+
+        .stat-card p {
+            font-size: 0.8rem;
+            color: #666;
+            margin-bottom: 0.25rem;
+        }
+
+        .stat-card data {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        /* Section Activité/Rappel */
+        .activity-section {
+            border-top: 1px dashed #e2e8f0;
+            padding-top: 1.5rem;
+        }
+
+        .activity-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 1rem;
+        }
+
+        .item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.95rem;
+            color: #334155;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            background-color: #16a34a; /* Vert pour actif/à jour */
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="teacher-dashboard">
+        <div class="header">
+            <div class="avatar-section">
+                <div class="avatar-placeholder">
+                    <i data-lucide="user" style="width: 20px; height: 20px;"></i>
+                </div>
+                <div>
+                    <h1>Bonjour, Profe</h1>
+                    <p class="date-sub">Espace de suivi</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <p>Élèves actifs</p>
+                <data>142</data>
+            </div>
+            <div class="stat-card">
+                <p>Devoirs reçus</p>
+                <data>18</data>
+            </div>
+        </div>
+
+        <div class="activity-section">
+            <p class="activity-title">Statut global</p>
+            <div class="item">
+                <span class="dot"></span>
+                <span>Tous les cours sont en ligne</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialisation de l'icône de l'enseignant
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Cours en Ligne</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #fafafa; /* Fond blanc cassé très propre */
+            color: #1a1a1a;
+        }
+
+        .dashboard {
+            width: 90%;
+            max-width: 440px;
+            padding: 2.5rem;
+            background: #ffffff;
+            border: 1px solid #eaeaea;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+        }
+
+        /* En-tête */
+        .header {
+            margin-bottom: 2rem;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border-radius: 100px;
+            margin-bottom: 0.75rem;
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.25rem;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Barre de progression */
+        .progress-section {
+            margin-bottom: 2rem;
+        }
+
+        .progress-text {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background: #f0f0f0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 65%; /* Progression ici */
+            background: #0284c7;
+            border-radius: 10px;
+        }
+
+        /* Prochaine étape */
+        .next-lesson {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: #f8fafc;
+            border-radius: 12px;
+            border: 1px solid #f1f5f9;
+        }
+
+        .icon-box {
+            background: #ffffff;
+            color: #0284c7;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            display: flex;
+        }
+
+        .lesson-info p {
+            font-size: 0.8rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .lesson-info h3 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dashboard">
+        <div class="header">
+            <span class="badge">En cours</span>
+            <h1>Design UI/UX Fondamentaux</h1>
+            <p class="subtitle">Par Julie Courtois</p>
+        </div>
+
+        <div class="progress-section">
+            <div class="progress-text">
+                <span>Progression</span>
+                <strong>65%</strong>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+
+        <div class="next-lesson">
+            <div class="icon-box">
+                <i data-lucide="play-circle" style="width: 24px; height: 24px;"></i>
+            </div>
+            <div class="lesson-info">
+                <p>Prochain module</p>
+                <h3>04. Les règles de la typographie</h3>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Active l'icône de lecture
+        lucide.createIcons();
+    </script>
+</body>
+</html>
